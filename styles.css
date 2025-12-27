@@ -1,0 +1,312 @@
+:root {
+    --color-primary: #C19A6B;
+    /* Tan/Gold */
+    --color-secondary: #D2B48C;
+    /* Lighter Tan */
+    --color-accent: #8D6E63;
+    /* Brownish */
+    --color-text: #333333;
+    --color-white: #FFFFFF;
+    --color-bg: #FDFBF7;
+    /* Very light beige background */
+    --font-main: 'Outfit', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--color-white);
+    min-height: 100vh;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Header */
+.header {
+    background-color: #C19A6B;
+    /* Fallback */
+    background: linear-gradient(135deg, #C19A6B 0%, #A07855 100%);
+    color: var(--color-white);
+    padding: 3rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIvPjwvc3ZnPg==');
+    /* Subtle dot pattern */
+    opacity: 0.3;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    position: relative;
+    z-index: 1;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.profile-image-container {
+    width: 200px;
+    height: 200px;
+    background-color: var(--color-white);
+    border-radius: 50%;
+    border: 8px solid rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.profile-placehoder {
+    font-size: 3rem;
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header-text h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info {
+    margin-left: auto;
+    text-align: right;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* Layout */
+.main-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    padding: 4rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Section Styling */
+.section {
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    background-color: #C19A6B;
+    color: var(--color-white);
+    display: inline-block;
+    padding: 0.5rem 2rem;
+    border-radius: 50px;
+    /* Pill shape */
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Experience */
+.experience-item {
+    margin-bottom: 2rem;
+    padding-left: 1rem;
+    border-left: 3px solid rgba(193, 154, 107, 0.3);
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.2rem;
+}
+
+.job-title {
+    color: #C19A6B;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.job-date {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #666;
+}
+
+.company-name {
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: #555;
+    font-style: italic;
+}
+
+.job-details,
+.coursework-list {
+    list-style-type: none;
+}
+
+.job-details li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.job-details li::before,
+.coursework-list li::before {
+    content: '•';
+    color: #C19A6B;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Education */
+.education-item {
+    margin-bottom: 2rem;
+}
+
+.degree {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.school {
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.coursework-title {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.coursework-list li {
+    margin-bottom: 0.3rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+/* Sidebar */
+.summary-section {
+    margin-bottom: 3rem;
+    font-weight: 500;
+    color: #444;
+}
+
+.summary-section p {
+    margin-bottom: 1rem;
+}
+
+.sidebar-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #C19A6B;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Skills */
+.skill-item {
+    margin-bottom: 1.5rem;
+}
+
+.skill-name {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.progress-bar {
+    height: 8px;
+    background-color: #E0E0E0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: #333;
+    /* Black bars as per resume */
+    border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .contact-info {
+        text-align: center;
+        margin: 0;
+    }
+
+    .main-layout {
+        grid-template-columns: 1fr;
+        padding: 2rem;
+        gap: 2rem;
+    }
+
+    .sidebar {
+        order: -1;
+        /* Sidebar with summary usually good to see early on mobile, or keep bottom? Resume usually top-down. 
+                      However, resume sidebars are often scanned concurrently. 
+                      Let's keep sidebar at bottom for mobile flow unless summary is critical introductory text.
+                      Actually, Summary text is important. Let's move Summary to top if we could, but structually it's in aside.
+                      Let's leave order as is for now, standard vertical stacking.
+                   */
+        order: 0;
+    }
+}
+
+/* Animations that are triggered by JS */
+
+/* 1. Scroll Reveal Effect */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 2. Progress Bar Animation */
+.progress {
+    width: 0;
+    /* JS will change this to target width */
+    transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
